@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@simonhaenisch](https://github.com/simonhaenisch) in [simonhaenisch/md-to-pdf](https://github.com/simonhaenisch/md-to-pdf).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 # Markdown to PDF
 
 [![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/simonhaenisch/md-to-pdf/main.yml?label=CI)](https://github.com/simonhaenisch/md-to-pdf/actions?query=branch%3Amaster)
